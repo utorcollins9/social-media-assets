@@ -1,0 +1,32 @@
+{
+  "slides": [
+    {
+      "title": "WhatsApp is not an order tracking system.",
+      "body": "Great for conversations. Not a replacement for structured order records."
+    },
+    {
+      "title": "Orders get buried.",
+      "body": "Messages, product choices and delivery details can become difficult to track."
+    },
+    {
+      "title": "Give customers a catalogue.",
+      "body": "Let customers browse products and add items to a cart."
+    },
+    {
+      "title": "Capture the order.",
+      "body": "Save customer details and order items in a database."
+    },
+    {
+      "title": "Keep WhatsApp.",
+      "body": "Send a structured order summary to continue the conversation."
+    },
+    {
+      "title": "Manage orders centrally.",
+      "body": "A protected admin area can help you review orders and products."
+    },
+    {
+      "title": "Build a better workflow.",
+      "body": "DM me ORDERS if your business needs a system like this."
+    }
+  ]
+}
