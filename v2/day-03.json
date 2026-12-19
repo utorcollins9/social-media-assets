@@ -1,0 +1,72 @@
+{
+  "slides": [
+    [
+      "BUSINESS SYSTEMS / SECURITY",
+      "A login screen is not a security system.",
+      "Protecting a business means controlling what users can actually access.",
+      [
+        "LOGIN ≠ AUTHORISATION",
+        "Swipe to see what matters."
+      ]
+    ],
+    [
+      "THE PROBLEM",
+      "Hidden buttons are not protection.",
+      "Someone can attempt to access an API directly, even if a button is hidden.",
+      [
+        "01  Protect server endpoints",
+        "02  Verify user identity",
+        "03  Check permissions"
+      ]
+    ],
+    [
+      "ACCESS CONTROL",
+      "Give users the right permissions.",
+      "Customers and administrators should not have the same access.",
+      [
+        "01  Customer access",
+        "02  Administrator access",
+        "03  Server-side checks"
+      ]
+    ],
+    [
+      "DATABASE SECURITY",
+      "Protect the data itself.",
+      "Row-level security can restrict which database records users can access.",
+      [
+        "SUPABASE RLS",
+        "Policies enforce access rules.",
+        "Test allowed and denied requests."
+      ]
+    ],
+    [
+      "DEFENCE IN DEPTH",
+      "Limit abusive requests.",
+      "Rate limiting helps reduce repeated requests to sensitive endpoints.",
+      [
+        "01  Order submissions",
+        "02  Booking requests",
+        "03  Contact forms"
+      ]
+    ],
+    [
+      "WHAT I BUILT / GLOWPOINT",
+      "Security beyond the interface.",
+      "My portfolio demo uses Supabase authentication, row-level security and rate limiting.",
+      [
+        "NEXT.JS / SUPABASE",
+        "UPSTASH REDIS",
+        "glowpoint-flame.vercel.app"
+      ]
+    ],
+    [
+      "LET’S BUILD / CUSTOM SOFTWARE",
+      "Build with security in mind.",
+      "I build business websites with access controls and protected workflows.",
+      [
+        "DM me “SECURE”",
+        "Let’s discuss your business needs."
+      ]
+    ]
+  ]
+}
