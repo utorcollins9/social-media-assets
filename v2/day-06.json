@@ -1,0 +1,68 @@
+{
+  "slides": [
+    [
+      "BUSINESS OPERATIONS",
+      "Your website needs a back office.",
+      "Customer-facing pages are only one part of a business system.",
+      [
+        "ADMIN SYSTEM",
+        "Manage the work behind the scenes."
+      ]
+    ],
+    [
+      "PRODUCT MANAGEMENT",
+      "Update your catalogue.",
+      "An admin interface can help maintain product information.",
+      [
+        "01 Product name",
+        "02 Price",
+        "03 Product images"
+      ]
+    ],
+    [
+      "ORDER MANAGEMENT",
+      "Keep order records visible.",
+      "A database-backed order list can help businesses review purchases.",
+      [
+        "ORDER RECORDS",
+        "Reference / Items"
+      ]
+    ],
+    [
+      "CUSTOMER REQUESTS",
+      "Organise incoming enquiries.",
+      "Keep booking requests and messages accessible to authorised staff.",
+      [
+        "01 Bookings",
+        "02 Messages"
+      ]
+    ],
+    [
+      "ACCESS CONTROL",
+      "Protect the admin area.",
+      "Administrative operations require appropriate permissions.",
+      [
+        "SERVER-SIDE CHECKS",
+        "Database access policies"
+      ]
+    ],
+    [
+      "GLOWPOINT / PORTFOLIO",
+      "A practical admin demo.",
+      "My project combines products, orders, bookings and admin management.",
+      [
+        "NEXT.JS / SUPABASE",
+        "glowpoint-flame.vercel.app"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Connect your business operations.",
+      "I build customer-facing websites with supporting management tools.",
+      [
+        "DM me “ADMIN”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}

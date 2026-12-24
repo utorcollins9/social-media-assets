@@ -1,0 +1,68 @@
+{
+  "slides": [
+    [
+      "CUSTOMER EXPERIENCE",
+      "Stop losing booking details.",
+      "Appointment requests deserve a clear and organised workflow.",
+      [
+        "BOOKING SYSTEM",
+        "From request to review."
+      ]
+    ],
+    [
+      "THE PROBLEM",
+      "Chats are hard to organise.",
+      "Dates and customer details can get buried in messages.",
+      [
+        "01 Customer name",
+        "02 Requested service",
+        "03 Preferred date"
+      ]
+    ],
+    [
+      "THE FORM",
+      "Collect the essentials.",
+      "A booking form can capture the information a business needs.",
+      [
+        "SERVICE / DATE",
+        "Contact details"
+      ]
+    ],
+    [
+      "THE DATABASE",
+      "Keep a record of each request.",
+      "Store submissions so the business can review them.",
+      [
+        "REQUEST RECORD",
+        "Illustrative workflow"
+      ]
+    ],
+    [
+      "THE ADMIN",
+      "Review bookings centrally.",
+      "An admin area can help staff organise customer requests.",
+      [
+        "01 View requests",
+        "02 Review details"
+      ]
+    ],
+    [
+      "GLOWPOINT / PORTFOLIO",
+      "A connected booking workflow.",
+      "My demo includes appointment requests and an admin area.",
+      [
+        "NEXT.JS / SUPABASE",
+        "glowpoint-flame.vercel.app"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Simplify your booking process.",
+      "I build websites that support practical business workflows.",
+      [
+        "DM me “BOOKING”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}

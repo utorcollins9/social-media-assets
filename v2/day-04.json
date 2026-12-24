@@ -1,0 +1,68 @@
+{
+  "slides": [
+    [
+      "DISCOVERABILITY",
+      "Can customers find your business?",
+      "A beautiful website is only useful when people can discover it.",
+      [
+        "SEARCH / AI DISCOVERY",
+        "Make your content understandable."
+      ]
+    ],
+    [
+      "THE PROBLEM",
+      "Images alone tell an incomplete story.",
+      "Search systems need meaningful text and clear page information.",
+      [
+        "01 Product names",
+        "02 Useful descriptions",
+        "03 Clear page titles"
+      ]
+    ],
+    [
+      "PAGE STRUCTURE",
+      "Give each product its own page.",
+      "A dedicated product URL can describe one item clearly.",
+      [
+        "PRODUCT PAGE",
+        "Name / Description / Price"
+      ]
+    ],
+    [
+      "STRUCTURED DATA",
+      "Make product details machine-readable.",
+      "Structured data helps systems interpret information on a page.",
+      [
+        "JSON-LD",
+        "Product / Offer / Price"
+      ]
+    ],
+    [
+      "REALISTIC EXPECTATIONS",
+      "Visibility is not guaranteed.",
+      "Technical SEO supports discovery, but does not promise rankings.",
+      [
+        "01 Accessible content",
+        "02 Accurate information"
+      ]
+    ],
+    [
+      "GLOWPOINT / PORTFOLIO",
+      "Built with discovery in mind.",
+      "My demo uses metadata and product structured data.",
+      [
+        "NEXT.JS / TYPESCRIPT",
+        "glowpoint-flame.vercel.app"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Make your website easier to discover.",
+      "I build websites with clear content and technical SEO foundations.",
+      [
+        "DM me “DISCOVER”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}
