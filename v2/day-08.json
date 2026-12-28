@@ -1,0 +1,68 @@
+{
+  "slides": [
+    [
+      "E-COMMERCE / TRUST",
+      "One product. One price.",
+      "Customers should see consistent pricing throughout their purchase journey.",
+      [
+        "PRODUCT / CART / CHECKOUT",
+        "Test the complete flow."
+      ]
+    ],
+    [
+      "PRODUCT PAGE",
+      "Use a clear price label.",
+      "Display the currency and price together, especially for local markets.",
+      [
+        "EXAMPLE PRICE",
+        "₦12,000 · Illustrative"
+      ]
+    ],
+    [
+      "SHOPPING CART",
+      "Check quantities and totals.",
+      "Adding two items should update the subtotal without changing currency.",
+      [
+        "1 × ₦12,000",
+        "2 × ₦12,000 = ₦24,000"
+      ]
+    ],
+    [
+      "CHECKOUT",
+      "Validate prices on the server.",
+      "Do not assume that values stored in a browser are always current.",
+      [
+        "SERVER-SIDE CHECK",
+        "Check the product price again."
+      ]
+    ],
+    [
+      "EDGE CASES",
+      "Show useful error messages.",
+      "If a price changes, tell the customer and let them review the new total.",
+      [
+        "PRICE CHANGED",
+        "Review the updated order"
+      ]
+    ],
+    [
+      "QUALITY ASSURANCE",
+      "Test the real customer journey.",
+      "Include one item, two items, and a product whose price has changed.",
+      [
+        "01 Unit price",
+        "02 Subtotal",
+        "03 Final total"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Make checkout more reliable.",
+      "I build and test practical e-commerce workflows using React and Next.js.",
+      [
+        "DM me “CHECKOUT”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}

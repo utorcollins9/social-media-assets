@@ -1,0 +1,69 @@
+{
+  "slides": [
+    [
+      "RESTAURANTS / CUSTOMER EXPERIENCE",
+      "A QR code is only the beginning.",
+      "A digital menu helps guests browse. Ordering needs a workflow.",
+      [
+        "SCAN / CHOOSE / ORDER",
+        "Make the next step clear."
+      ]
+    ],
+    [
+      "TABLE IDENTIFICATION",
+      "Know where the order came from.",
+      "Give each table a unique menu link so staff can identify the table.",
+      [
+        "EXAMPLE",
+        "Table 01 · Table 02"
+      ]
+    ],
+    [
+      "GUEST EXPERIENCE",
+      "Make the menu easy to browse.",
+      "Show categories, prices, useful photos and availability.",
+      [
+        "01 Food",
+        "02 Drinks",
+        "03 Specials"
+      ]
+    ],
+    [
+      "ORDER WORKFLOW",
+      "Keep every order organised.",
+      "An order record helps staff review items and quantities.",
+      [
+        "EXAMPLE ORDER",
+        "#ORD-104 / Table 02",
+        "Illustrative data"
+      ]
+    ],
+    [
+      "PAYMENT",
+      "Separate ordering from payment.",
+      "Not every restaurant wants customers to pay before eating.",
+      [
+        "ORDER FIRST",
+        "Settle the bill later"
+      ]
+    ],
+    [
+      "STAFF EXPERIENCE",
+      "Give staff a central queue.",
+      "Guest and waiter orders can be routed to one shared list.",
+      [
+        "NEW / PREPARING / SERVED",
+        "Design for the actual workflow"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Design around your restaurant.",
+      "I build websites and business workflows with clear customer experiences.",
+      [
+        "DM me “MENU”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}

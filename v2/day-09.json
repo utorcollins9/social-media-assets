@@ -1,0 +1,69 @@
+{
+  "slides": [
+    [
+      "CUSTOMER EXPERIENCE",
+      "Did your message actually send?",
+      "A contact form needs to communicate what happened after someone taps Submit.",
+      [
+        "FORM STATES",
+        "Idle / Sending / Success / Error"
+      ]
+    ],
+    [
+      "BEFORE SUBMITTING",
+      "Guide the customer.",
+      "Use clear labels and explain the information that is required.",
+      [
+        "01 Name",
+        "02 Contact details",
+        "03 Message"
+      ]
+    ],
+    [
+      "WHILE SENDING",
+      "Show that work is happening.",
+      "A pending state helps people understand that the request is being processed.",
+      [
+        "SENDING…",
+        "Avoid repeated submissions"
+      ]
+    ],
+    [
+      "WHEN IT WORKS",
+      "Confirm the outcome.",
+      "A success message should reflect a real saved or delivered request.",
+      [
+        "REQUEST RECEIVED",
+        "Show the next step"
+      ]
+    ],
+    [
+      "WHEN IT FAILS",
+      "Keep their information.",
+      "Explain what went wrong and allow a retry without retyping everything.",
+      [
+        "TRY AGAIN",
+        "Keep the entered details"
+      ]
+    ],
+    [
+      "TESTING",
+      "Test more than the happy path.",
+      "Check missing fields, slow networks, errors and successful submissions.",
+      [
+        "01 Empty form",
+        "02 Slow request",
+        "03 Failed response"
+      ]
+    ],
+    [
+      "LET’S BUILD",
+      "Build forms people can trust.",
+      "I build clear, responsive web experiences that support business workflows.",
+      [
+        "DM me “FORM”",
+        "Collins Utor"
+      ]
+    ]
+  ]
+}
